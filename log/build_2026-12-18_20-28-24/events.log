@@ -1,0 +1,54 @@
+[0.000000] (-) TimerEvent: {}
+[0.001382] (huge_task) JobQueued: {'identifier': 'huge_task', 'dependencies': OrderedDict()}
+[0.001425] (huge_task) JobStarted: {'identifier': 'huge_task'}
+[0.099847] (-) TimerEvent: {}
+[0.201025] (-) TimerEvent: {}
+[0.304190] (-) TimerEvent: {}
+[0.406099] (-) TimerEvent: {}
+[0.508052] (-) TimerEvent: {}
+[0.608562] (-) TimerEvent: {}
+[0.710418] (-) TimerEvent: {}
+[0.810795] (-) TimerEvent: {}
+[0.911305] (-) TimerEvent: {}
+[1.012014] (-) TimerEvent: {}
+[1.112695] (-) TimerEvent: {}
+[1.213859] (-) TimerEvent: {}
+[1.290961] (huge_task) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/zsy/huge_task_ws/build/huge_task/build', '--no-deps', 'symlink_data'], 'cwd': '/home/zsy/huge_task_ws/build/huge_task', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'zsy'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/zsy'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/zsy/huge_task_ws/src/huge_task'), ('TERM_PROGRAM_VERSION', '1.148.0'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '1069'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1356'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=03495a63b5b17d03de046da46b251a18'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '15824'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'zsy'), ('JOURNAL_STREAM', '8:17049'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zsy'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/zsy/下载/VSCode-linux-x64/bin:/home/zsy/下载/VSCode-linux-x64/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/zsy/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/zsy/下载/VSCode-linux-x64/bin/copilot-shim'), ('SESSION_MANAGER', 'local/zsy-virtual-machine:@/tmp/.ICE-unix/1356,unix/zsy-virtual-machine:/tmp/.ICE-unix/1356'), ('INVOCATION_ID', 'd46a84d39186437aa370b115796c10a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/zsy/huge_task_ws/build/huge_task'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'fd802c39977db57c3f6c6c8d20b18973'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=03495a63b5b17d03de046da46b251a18'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/zsy/huge_task_ws/build/huge_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1')]), 'shell': False}
+[1.314143] (-) TimerEvent: {}
+[1.414682] (-) TimerEvent: {}
+[1.515549] (-) TimerEvent: {}
+[1.616652] (-) TimerEvent: {}
+[1.717345] (-) TimerEvent: {}
+[1.818030] (-) TimerEvent: {}
+[1.918722] (-) TimerEvent: {}
+[1.925333] (huge_task) StdoutLine: {'line': b'running develop\n'}
+[2.019124] (-) TimerEvent: {}
+[2.120342] (-) TimerEvent: {}
+[2.212216] (huge_task) StdoutLine: {'line': b'running egg_info\n'}
+[2.212457] (huge_task) StdoutLine: {'line': b'creating huge_task.egg-info\n'}
+[2.213438] (huge_task) StdoutLine: {'line': b'writing huge_task.egg-info/PKG-INFO\n'}
+[2.213568] (huge_task) StdoutLine: {'line': b'writing dependency_links to huge_task.egg-info/dependency_links.txt\n'}
+[2.213629] (huge_task) StdoutLine: {'line': b'writing entry points to huge_task.egg-info/entry_points.txt\n'}
+[2.213680] (huge_task) StdoutLine: {'line': b'writing requirements to huge_task.egg-info/requires.txt\n'}
+[2.213728] (huge_task) StdoutLine: {'line': b'writing top-level names to huge_task.egg-info/top_level.txt\n'}
+[2.213959] (huge_task) StdoutLine: {'line': b"writing manifest file 'huge_task.egg-info/SOURCES.txt'\n"}
+[2.215099] (huge_task) StdoutLine: {'line': b"reading manifest file 'huge_task.egg-info/SOURCES.txt'\n"}
+[2.216052] (huge_task) StdoutLine: {'line': b"writing manifest file 'huge_task.egg-info/SOURCES.txt'\n"}
+[2.218492] (huge_task) StdoutLine: {'line': b'running build_ext\n'}
+[2.218994] (huge_task) StdoutLine: {'line': b'Creating /home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages/huge-task.egg-link (link to .)\n'}
+[2.220611] (huge_task) StdoutLine: {'line': b'Installing cmd_vel_bridge script to /home/zsy/huge_task_ws/install/huge_task/lib/huge_task\n'}
+[2.220747] (-) TimerEvent: {}
+[2.221109] (huge_task) StdoutLine: {'line': b'\n'}
+[2.221473] (huge_task) StdoutLine: {'line': b'Installed /home/zsy/huge_task_ws/build/huge_task\n'}
+[2.221744] (huge_task) StdoutLine: {'line': b'running symlink_data\n'}
+[2.221820] (huge_task) StdoutLine: {'line': b'creating /home/zsy/huge_task_ws/install/huge_task/share/ament_index\n'}
+[2.221889] (huge_task) StdoutLine: {'line': b'creating /home/zsy/huge_task_ws/install/huge_task/share/ament_index/resource_index\n'}
+[2.221954] (huge_task) StdoutLine: {'line': b'creating /home/zsy/huge_task_ws/install/huge_task/share/ament_index/resource_index/packages\n'}
+[2.222001] (huge_task) StdoutLine: {'line': b'symbolically linking /home/zsy/huge_task_ws/build/huge_task/resource/huge_task -> /home/zsy/huge_task_ws/install/huge_task/share/ament_index/resource_index/packages\n'}
+[2.222047] (huge_task) StdoutLine: {'line': b'symbolically linking /home/zsy/huge_task_ws/build/huge_task/package.xml -> /home/zsy/huge_task_ws/install/huge_task/share/huge_task\n'}
+[2.222101] (huge_task) StdoutLine: {'line': b'creating /home/zsy/huge_task_ws/install/huge_task/share/huge_task/launch\n'}
+[2.222323] (huge_task) StdoutLine: {'line': b'creating /home/zsy/huge_task_ws/install/huge_task/share/huge_task/config\n'}
+[2.222388] (huge_task) StdoutLine: {'line': b'symbolically linking /home/zsy/huge_task_ws/build/huge_task/config/motion.yaml -> /home/zsy/huge_task_ws/install/huge_task/share/huge_task/config\n'}
+[2.276612] (huge_task) CommandEnded: {'returncode': 0}
+[2.301648] (huge_task) JobEnded: {'identifier': 'huge_task', 'rc': 0}
+[2.302392] (-) EventReactorShutdown: {}

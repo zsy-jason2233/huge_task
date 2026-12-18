@@ -1,0 +1,27 @@
+[1.291s] Invoking command in '/home/zsy/huge_task_ws/build/huge_task': PYTHONPATH=/home/zsy/huge_task_ws/build/huge_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zsy/huge_task_ws/build/huge_task/build --no-deps symlink_data
+[1.924s] running develop
+[2.211s] running egg_info
+[2.211s] creating huge_task.egg-info
+[2.212s] writing huge_task.egg-info/PKG-INFO
+[2.212s] writing dependency_links to huge_task.egg-info/dependency_links.txt
+[2.212s] writing entry points to huge_task.egg-info/entry_points.txt
+[2.212s] writing requirements to huge_task.egg-info/requires.txt
+[2.212s] writing top-level names to huge_task.egg-info/top_level.txt
+[2.213s] writing manifest file 'huge_task.egg-info/SOURCES.txt'
+[2.214s] reading manifest file 'huge_task.egg-info/SOURCES.txt'
+[2.215s] writing manifest file 'huge_task.egg-info/SOURCES.txt'
+[2.217s] running build_ext
+[2.218s] Creating /home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages/huge-task.egg-link (link to .)
+[2.219s] Installing cmd_vel_bridge script to /home/zsy/huge_task_ws/install/huge_task/lib/huge_task
+[2.220s] 
+[2.220s] Installed /home/zsy/huge_task_ws/build/huge_task
+[2.220s] running symlink_data
+[2.220s] creating /home/zsy/huge_task_ws/install/huge_task/share/ament_index
+[2.221s] creating /home/zsy/huge_task_ws/install/huge_task/share/ament_index/resource_index
+[2.221s] creating /home/zsy/huge_task_ws/install/huge_task/share/ament_index/resource_index/packages
+[2.221s] symbolically linking /home/zsy/huge_task_ws/build/huge_task/resource/huge_task -> /home/zsy/huge_task_ws/install/huge_task/share/ament_index/resource_index/packages
+[2.221s] symbolically linking /home/zsy/huge_task_ws/build/huge_task/package.xml -> /home/zsy/huge_task_ws/install/huge_task/share/huge_task
+[2.221s] creating /home/zsy/huge_task_ws/install/huge_task/share/huge_task/launch
+[2.221s] creating /home/zsy/huge_task_ws/install/huge_task/share/huge_task/config
+[2.221s] symbolically linking /home/zsy/huge_task_ws/build/huge_task/config/motion.yaml -> /home/zsy/huge_task_ws/install/huge_task/share/huge_task/config
+[2.276s] Invoked command in '/home/zsy/huge_task_ws/build/huge_task' returned '0': PYTHONPATH=/home/zsy/huge_task_ws/build/huge_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zsy/huge_task_ws/build/huge_task/build --no-deps symlink_data

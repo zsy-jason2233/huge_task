@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing huge_task.egg-info/PKG-INFO
+writing dependency_links to huge_task.egg-info/dependency_links.txt
+writing entry points to huge_task.egg-info/entry_points.txt
+writing requirements to huge_task.egg-info/requires.txt
+writing top-level names to huge_task.egg-info/top_level.txt
+reading manifest file 'huge_task.egg-info/SOURCES.txt'
+writing manifest file 'huge_task.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages/huge-task.egg-link (link to .)
+Installing cmd_vel_bridge script to /home/zsy/huge_task_ws/install/huge_task/lib/huge_task
+
+Installed /home/zsy/huge_task_ws/build/huge_task
+running symlink_data

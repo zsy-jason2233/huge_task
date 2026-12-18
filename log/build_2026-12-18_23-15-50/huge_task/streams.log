@@ -1,0 +1,17 @@
+[1.341s] Invoking command in '/home/zsy/huge_task_ws/build/huge_task': PYTHONPATH=/home/zsy/huge_task_ws/build/huge_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zsy/huge_task_ws/build/huge_task/build --no-deps symlink_data
+[1.672s] running develop
+[1.837s] running egg_info
+[1.838s] writing huge_task.egg-info/PKG-INFO
+[1.839s] writing dependency_links to huge_task.egg-info/dependency_links.txt
+[1.839s] writing entry points to huge_task.egg-info/entry_points.txt
+[1.840s] writing requirements to huge_task.egg-info/requires.txt
+[1.841s] writing top-level names to huge_task.egg-info/top_level.txt
+[1.843s] reading manifest file 'huge_task.egg-info/SOURCES.txt'
+[1.843s] writing manifest file 'huge_task.egg-info/SOURCES.txt'
+[1.845s] running build_ext
+[1.845s] Creating /home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages/huge-task.egg-link (link to .)
+[1.847s] Installing cmd_vel_bridge script to /home/zsy/huge_task_ws/install/huge_task/lib/huge_task
+[1.847s] 
+[1.848s] Installed /home/zsy/huge_task_ws/build/huge_task
+[1.849s] running symlink_data
+[1.880s] Invoked command in '/home/zsy/huge_task_ws/build/huge_task' returned '0': PYTHONPATH=/home/zsy/huge_task_ws/build/huge_task/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zsy/huge_task_ws/install/huge_task/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/zsy/huge_task_ws/build/huge_task/build --no-deps symlink_data

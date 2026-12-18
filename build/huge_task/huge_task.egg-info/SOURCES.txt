@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+config/motion.yaml
+huge_task/__init__.py
+huge_task.egg-info/PKG-INFO
+huge_task.egg-info/SOURCES.txt
+huge_task.egg-info/dependency_links.txt
+huge_task.egg-info/entry_points.txt
+huge_task.egg-info/requires.txt
+huge_task.egg-info/top_level.txt
+huge_task.egg-info/zip-safe
+huge_task/motion_control/__init__.py
+huge_task/motion_control/protocol.py
+resource/huge_task

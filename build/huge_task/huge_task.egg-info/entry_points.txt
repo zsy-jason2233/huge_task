@@ -1,0 +1,3 @@
+[console_scripts]
+cmd_vel_bridge = huge_task.motion_control.cmd_vel_bridge:main
+
